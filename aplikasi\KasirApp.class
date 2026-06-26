@@ -1,0 +1,17 @@
+package aplikasi;
+
+import model.Makanan;
+import model.Minuman;
+
+public class KasirApp {
+    public static void main(String[] args) {
+        Makanan makanan = new Makanan("Nasi Goreng", 20000, 2);
+        Minuman minuman = new Minuman("Es Teh", 5000, 3);
+
+        System.out.println("=== Struk ===");
+        System.out.println("Makanan: " + makanan.getNama());
+        System.out.println("Total makanan: " + makanan.hitungTotal());
+        System.out.println("Minuman: " + minuman.getNama());
+        System.out.println("Total minuman: " + minuman.hitungTotal());
+    }
+}
